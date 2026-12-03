@@ -1,0 +1,27 @@
+FACTURA AUTOMATICA - proyecto Android Studio (Kotlin)
+=====================================================
+
+COMO GENERAR EL APK
+  1. Instala Android Studio (developer.android.com/studio).
+  2. File > Open... y elige esta carpeta (la que contiene settings.gradle.kts).
+  3. Espera a que termine "Gradle sync" (la primera vez descarga cosas; hace
+     falta internet). Si te propone actualizar Gradle / Android Gradle Plugin,
+     puedes aceptar. Si pide instalar Android SDK Platform 34, acepta.
+  4. Menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+  5. Al terminar, pulsa "locate" en el aviso. El APK esta en:
+        app/build/outputs/apk/debug/app-debug.apk
+  6. Copialo al movil (cable o pen) e instalalo (permitir origenes desconocidos).
+  Para probar con el movil conectado por USB: activa "Depuracion USB" y pulsa
+  el boton verde Run.
+
+QUE HACE
+  - Formulario: fecha, nº factura, cliente, DNI/CIF, domicilio, poblacion
+  - 8 lineas (cantidad, concepto, precio/km, km). Importe = precio x km.
+  - Base imponible, IVA (10 por defecto, editable) y total, en vivo.
+  - Guardar: crea factura_N.pdf (pregunta si ya existe) y lo copia a
+    Descargas/Factura automatica.
+  - Imprimir: abre el dialogo de impresion de Android (impresora o
+    "Guardar como PDF"). Si el PDF no existe todavia, lo crea antes.
+  - Salir (y boton atras) pide confirmacion.
+
+NOTA: esta version NO genera el Excel (.xlsx); solo el PDF.
